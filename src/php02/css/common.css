@@ -1,0 +1,11 @@
+.header {
+    background: #000;
+    font-size: 24px;
+    height: 60px;
+    padding: 10px;
+}
+
+.header__ttl {
+    color: aliceblue;
+    margin-left: 120px;
+}

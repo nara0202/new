@@ -1,0 +1,29 @@
+.main {
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.flag__ja {
+    width: 50%;
+}
+
+.flag__cun {
+    width: 50%;
+}
+
+.wrap__ja {
+    display: flex;
+}
+
+.wrap__cun {
+    display: flex;
+}
+
+.main__bor__ja {
+    width: 50px;
+}
+
+.main__bor__con {
+    width:50px;
+}
